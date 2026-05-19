@@ -1,0 +1,235 @@
+{
+  "brand": {
+    "name": "LUXURYA",
+    "tagline": "Écosystème Mondial de Vitalité",
+    "subtitle": "Alger, Algérie"
+  },
+  "nav": {
+    "gym": "Gym",
+    "aqua": "Aqua",
+    "salon": "Salon",
+    "memberships": "Adhésions",
+    "locations": "Adresses",
+    "bookNow": "Réserver"
+  },
+  "hero": {
+    "welcome": "Bienvenue à",
+    "title": "LUXURYA",
+    "subtitle": "Écosystème Mondial de Vitalité",
+    "scrollPrompt": "Défilez pour explorer",
+    "ctaDiscover": "Découvrir Notre Monde",
+    "ctaBook": "Réserver Votre Expérience"
+  },
+  "pillars": {
+    "title": "Nos Piliers",
+    "subtitle": "Trois sanctuaires. Une vision unifiée de la vitalité.",
+    "gym": {
+      "title": "LE GYM",
+      "description": "Performance maximale grâce à un équipement de pointe, des coachs experts et une atmosphère qui exige l'excellence.",
+      "cta": "Découvrir Plus"
+    },
+    "aqua": {
+      "title": "L'AQUA",
+      "description": "Récupération et hydrothérapie à travers des piscines immaculées, des traitements aquatiques thérapeutiques et des rituels de relaxation profonde.",
+      "cta": "Découvrir Plus"
+    },
+    "salon": {
+      "title": "LE SALON",
+      "description": "Esthétique intemporelle et beauté à travers des traitements de précision, des produits premium et un art magistral.",
+      "cta": "Découvrir Plus"
+    }
+  },
+  "manifesto": {
+    "title": "NOUS SOMMES UN ÉCOSYSTÈME MONDIAL DE VITALITÉ",
+    "text": "Préparer, transformer et renouveler votre corps et votre esprit. Trois sanctuaires unis sous une seule philosophie : que le vrai bien-être n'est pas une destination, mais un voyage continu d'élévation.",
+    "cta": "Rejoindre le Voyage"
+  },
+  "signature": {
+    "prompt": "Cliquez & Maintenez",
+    "subtitle": "Le Sommet du Bien-Être",
+    "description": "Découvrez la touche signature Luxurya"
+  },
+  "stats": {
+    "members": "Membres Actifs",
+    "sqm": "Mètres Carrés",
+    "experts": "Experts Bien-Être",
+    "satisfaction": "Taux de Satisfaction"
+  },
+  "testimonials": {
+    "title": "Voix de la Vitalité",
+    "subtitle": "Ce que nos membres disent de leur expérience Luxurya"
+  },
+  "facilities": {
+    "features": "Caractéristiques & Commodités",
+    "services": "Services Signature",
+    "programs": "Programmes",
+    "cta": "Rejoindre",
+    "book": "Réserver une Séance"
+  },
+  "gym": {
+    "title": "LUXURYA GYM",
+    "subtitle": "Performance Maximale",
+    "description": "Là où l'ambition rencontre la précision. Notre installation ultramoderne à Alger combine un équipement de pointe avec des coachs experts pour repousser vos limites et redéfinir ce qui est possible.",
+    "features": [
+      "Équipement de musculation et cardio de classe mondiale",
+      "Entraînement personnel avec coachs certifiés",
+      "Cours de fitness collectifs",
+      "Plateformes d'haltérophilie olympique",
+      "Zones d'entraînement fonctionnel",
+      "Zone de récupération et d'étirement",
+      "Consultation nutritionnelle",
+      "Vestiaires privés"
+    ],
+    "services": [
+      { "name": "Entraînement Personnel", "desc": "Séances individuelles avec des coachs d'élite" },
+      { "name": "Cours Collectifs", "desc": "HIIT, Yoga, Pilates, Spinning" },
+      { "name": "Programmation Force", "desc": "Plans de surcharge progressive personnalisés" },
+      { "name": "Séances de Récupération", "desc": "Rouleau en mousse, étirements, cryothérapie" }
+    ]
+  },
+  "aqua": {
+    "title": "LUXURYA AQUA",
+    "subtitle": "Récupération & Hydrothérapie",
+    "description": "Immergez-vous dans le pouvoir guérisseur de l'eau. Notre sanctuaire aquatique offre des piscines thérapeutiques, des hydromassages et des programmes de récupération aquatique conçus pour restaurer et rajeunir.",
+    "features": [
+      "Piscine intérieure de taille olympique",
+      "Jets de massage hydrothérapie",
+      "Expérience de bain thermal",
+      "Sauna et hammams",
+      "Bains froids",
+      "Cours d'aqua fitness",
+      "Leçons de natation",
+      "Salons de relaxation"
+    ],
+    "services": [
+      { "name": "Hydrothérapie", "desc": "Traitements thérapeutiques à base d'eau" },
+      { "name": "Aqua Fitness", "desc": "Entraînements aquatiques à faible impact" },
+      { "name": "Expérience Thermale", "desc": "Circuits sauna, hammam et thermal" },
+      { "name": "Coaching de Natation", "desc": "Entraînement technique et d'endurance" }
+    ]
+  },
+  "salon": {
+    "title": "LUXURYA SALON",
+    "subtitle": "Esthétique Intemporelle & Beauté",
+    "description": "Là où l'art rencontre la science. Nos stylistes et esthéticiennes maîtres offrent des traitements transformateurs utilisant les meilleurs produits du monde, pour que vous sembliez et vous sentiez extraordinaires.",
+    "features": [
+      "Suites de traitement privées",
+      "Coiffure et coloration",
+      "Soins du visage",
+      "Manucure et pédicure",
+      "Art du maquillage",
+      "Soins corporels",
+      "Bar à produits premium",
+      "Salon champagne"
+    ],
+    "services": [
+      { "name": "Art Capillaire", "desc": "Coupe, couleur et coiffure par des maîtres" },
+      { "name": "Rajunissement Cutané", "desc": "Soins faciaux avancés" },
+      { "name": "Sculpture Corporelle", "desc": "Thérapies de modelage et de tonification" },
+      { "name": "Forfaits Mariée", "desc": "Préparation complète pour le jour du mariage" }
+    ]
+  },
+  "memberships": {
+    "title": "Adhésions",
+    "subtitle": "Choisissez votre chemin vers la vitalité",
+    "popular": "Plus Populaire",
+    "perMonth": "/mois",
+    "tiers": {
+      "vitality": {
+        "name": "VITALITÉ",
+        "description": "Accès essentiel pour commencer votre parcours bien-être",
+        "features": [
+          "Accès Gym (heures creuses)",
+          "Accès piscine et sauna",
+          "2 services Salon/mois",
+          "Cours de fitness collectifs",
+          "Accès vestiaires"
+        ]
+      },
+      "apex": {
+        "name": "APEX",
+        "description": "Accès illimité dans toutes les installations",
+        "features": [
+          "Accès Gym 24/7",
+          "Aqua & Spa illimités",
+          "4 services Salon/mois",
+          "Entraînement personnel (2x/mois)",
+          "Consultation nutritionnelle",
+          "Réservation prioritaire",
+          "Invitations (2/mois)"
+        ]
+      },
+      "eternal": {
+        "name": "ÉTERNEL",
+        "description": "L'expérience bien-être ultime de luxe",
+        "features": [
+          "Tous les avantages Apex",
+          "Services Salon illimités",
+          "Entraînement personnel hebdomadaire",
+          "Thérapie de massage mensuelle",
+          "Vestiaire privé",
+          "Accès salon VIP",
+          "Service de conciergerie",
+          "Évaluations bien-être trimestrielles"
+        ]
+      }
+    },
+    "cta": "Choisir"
+  },
+  "locations": {
+    "title": "Nos Adresses",
+    "subtitle": "Retrouvez-nous au cœur d'Alger",
+    "address": "Adresse",
+    "hours": "Heures d'Ouverture",
+    "phone": "Téléphone",
+    "directions": "Itinéraire",
+    "cta": "Visitez-Nous"
+  },
+  "booking": {
+    "title": "Réservez Votre Expérience",
+    "subtitle": "Commencez votre voyage vers la vitalité",
+    "form": {
+      "facility": "Choisir l'Établissement",
+      "facilityPlaceholder": "Sélectionnez un établissement",
+      "service": "Choisir le Service",
+      "servicePlaceholder": "Sélectionnez un service",
+      "membership": "Ou Choisir une Adhésion",
+      "membershipPlaceholder": "Sélectionnez un niveau",
+      "fullName": "Nom Complet",
+      "fullNamePlaceholder": "Entrez votre nom complet",
+      "phone": "Numéro de Téléphone",
+      "phonePlaceholder": "Entrez votre numéro",
+      "message": "Message (Optionnel)",
+      "messagePlaceholder": "Demandes spéciales ou notes",
+      "submit": "Soumettre l'Inscription",
+      "submitting": "Envoi en cours...",
+      "success": "Merci ! Nous vous contacterons sous peu pour confirmer votre réservation.",
+      "required": "Ce champ est obligatoire",
+      "invalidPhone": "Veuillez entrer un numéro valide"
+    },
+    "facilities": {
+      "gym": "Luxurya Gym",
+      "aqua": "Luxurya Aqua",
+      "salon": "Luxurya Salon"
+    }
+  },
+  "footer": {
+    "tagline": "Écosystème Mondial de Vitalité",
+    "links": {
+      "privacy": "Politique de Confidentialité",
+      "terms": "Conditions d'Utilisation",
+      "contact": "Contact",
+      "careers": "Carrières"
+    },
+    "social": "Suivez-Nous",
+    "copyright": "© {{year}} Luxurya. Tous droits réservés.",
+    "location": "Alger, Algérie"
+  },
+  "floating": {
+    "bookNow": "Réserver",
+    "whatsapp": "Discuter sur WhatsApp"
+  },
+  "preloader": {
+    "loading": "Chargement"
+  }
+}

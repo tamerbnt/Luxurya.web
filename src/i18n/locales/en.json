@@ -1,0 +1,235 @@
+{
+  "brand": {
+    "name": "LUXURYA",
+    "tagline": "Global Vitality Ecosystem",
+    "subtitle": "Algiers, Algeria"
+  },
+  "nav": {
+    "gym": "Gym",
+    "aqua": "Aqua",
+    "salon": "Salon",
+    "memberships": "Memberships",
+    "locations": "Locations",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "welcome": "Welcome to",
+    "title": "LUXURYA",
+    "subtitle": "Global Vitality Ecosystem",
+    "scrollPrompt": "Scroll to explore",
+    "ctaDiscover": "Discover Our World",
+    "ctaBook": "Book Your Experience"
+  },
+  "pillars": {
+    "title": "Our Pillars",
+    "subtitle": "Three sanctuaries. One unified vision of vitality.",
+    "gym": {
+      "title": "THE GYM",
+      "description": "Peak performance through cutting-edge equipment, expert coaching, and an atmosphere that demands excellence.",
+      "cta": "Discover More"
+    },
+    "aqua": {
+      "title": "THE AQUA",
+      "description": "Recovery and hydrotherapy through pristine pools, therapeutic water treatments, and deep relaxation rituals.",
+      "cta": "Discover More"
+    },
+    "salon": {
+      "title": "THE SALON",
+      "description": "Ageless aesthetics and beauty through precision treatments, premium products, and masterful artistry.",
+      "cta": "Discover More"
+    }
+  },
+  "manifesto": {
+    "title": "WE ARE A GLOBAL VITALITY ECOSYSTEM",
+    "text": "Preparing, transforming, and renewing your body and mind. Three sanctuaries united under one philosophy: that true wellness is not a destination, but a continuous journey of elevation.",
+    "cta": "Join the Journey"
+  },
+  "signature": {
+    "prompt": "Click & Hold",
+    "subtitle": "The Pinnacle of Wellness",
+    "description": "Experience the Luxurya signature touch"
+  },
+  "stats": {
+    "members": "Active Members",
+    "sqm": "Square Meters",
+    "experts": "Wellness Experts",
+    "satisfaction": "Satisfaction Rate"
+  },
+  "testimonials": {
+    "title": "Voices of Vitality",
+    "subtitle": "What our members say about their Luxurya experience"
+  },
+  "facilities": {
+    "features": "Features & Amenities",
+    "services": "Signature Services",
+    "programs": "Programs",
+    "cta": "Join Now",
+    "book": "Book a Session"
+  },
+  "gym": {
+    "title": "LUXURYA GYM",
+    "subtitle": "Peak Performance",
+    "description": "Where ambition meets precision. Our state-of-the-art facility in Algiers combines cutting-edge equipment with expert coaching to push your limits and redefine what's possible.",
+    "features": [
+      "World-class strength & cardio equipment",
+      "Personal training with certified coaches",
+      "Group fitness classes",
+      "Olympic lifting platforms",
+      "Functional training zones",
+      "Recovery & stretching area",
+      "Nutrition consultation",
+      "Private locker rooms"
+    ],
+    "services": [
+      { "name": "Personal Training", "desc": "One-on-one sessions with elite coaches" },
+      { "name": "Group Classes", "desc": "HIIT, Yoga, Pilates, Spinning" },
+      { "name": "Strength Programming", "desc": "Customized progressive overload plans" },
+      { "name": "Recovery Sessions", "desc": "Foam rolling, stretching, cryotherapy" }
+    ]
+  },
+  "aqua": {
+    "title": "LUXURYA AQUA",
+    "subtitle": "Recovery & Hydrotherapy",
+    "description": "Immerse yourself in the healing power of water. Our aquatic sanctuary offers therapeutic pools, hydro-massage, and water-based recovery programs designed to restore and rejuvenate.",
+    "features": [
+      "Olympic-size indoor pool",
+      "Hydrotherapy massage jets",
+      "Thermal bath experience",
+      "Sauna & steam rooms",
+      "Cold plunge pools",
+      "Aqua fitness classes",
+      "Swimming lessons",
+      "Relaxation lounges"
+    ],
+    "services": [
+      { "name": "Hydrotherapy", "desc": "Water-based therapeutic treatments" },
+      { "name": "Aqua Fitness", "desc": "Low-impact water workouts" },
+      { "name": "Thermal Experience", "desc": "Sauna, steam, and thermal circuits" },
+      { "name": "Swimming Coaching", "desc": "Technique and endurance training" }
+    ]
+  },
+  "salon": {
+    "title": "LUXURYA SALON",
+    "subtitle": "Ageless Aesthetics & Beauty",
+    "description": "Where artistry meets science. Our master stylists and aestheticians deliver transformative treatments using the world's finest products, ensuring you look and feel extraordinary.",
+    "features": [
+      "Private treatment suites",
+      "Hair styling & coloring",
+      "Facial treatments",
+      "Manicure & pedicure",
+      "Makeup artistry",
+      "Body treatments",
+      "Premium product bar",
+      "Champagne lounge"
+    ],
+    "services": [
+      { "name": "Hair Artistry", "desc": "Cut, color, and styling by masters" },
+      { "name": "Skin Rejuvenation", "desc": "Advanced facial treatments" },
+      { "name": "Body Contouring", "desc": "Sculpting and toning therapies" },
+      { "name": "Bridal Packages", "desc": "Complete wedding day preparation" }
+    ]
+  },
+  "memberships": {
+    "title": "Memberships",
+    "subtitle": "Choose your path to vitality",
+    "popular": "Most Popular",
+    "perMonth": "/month",
+    "tiers": {
+      "vitality": {
+        "name": "VITALITY",
+        "description": "Essential access to begin your wellness journey",
+        "features": [
+          "Gym access (off-peak hours)",
+          "Pool & sauna access",
+          "2 Salon services/month",
+          "Group fitness classes",
+          "Locker room access"
+        ]
+      },
+      "apex": {
+        "name": "APEX",
+        "description": "Unlimited access across all facilities",
+        "features": [
+          "24/7 Gym access",
+          "Unlimited Aqua & Spa",
+          "4 Salon services/month",
+          "Personal training (2x/month)",
+          "Nutrition consultation",
+          "Priority booking",
+          "Guest passes (2/month)"
+        ]
+      },
+      "eternal": {
+        "name": "ETERNAL",
+        "description": "The ultimate luxury wellness experience",
+        "features": [
+          "All Apex benefits",
+          "Unlimited Salon services",
+          "Weekly personal training",
+          "Monthly massage therapy",
+          "Private locker suite",
+          "VIP lounge access",
+          "Concierge service",
+          "Quarterly wellness assessments"
+        ]
+      }
+    },
+    "cta": "Select Plan"
+  },
+  "locations": {
+    "title": "Our Locations",
+    "subtitle": "Find us in the heart of Algiers",
+    "address": "Address",
+    "hours": "Opening Hours",
+    "phone": "Phone",
+    "directions": "Get Directions",
+    "cta": "Visit Us"
+  },
+  "booking": {
+    "title": "Book Your Experience",
+    "subtitle": "Begin your journey to vitality",
+    "form": {
+      "facility": "Choose Facility",
+      "facilityPlaceholder": "Select a facility",
+      "service": "Choose Service",
+      "servicePlaceholder": "Select a service",
+      "membership": "Or Choose Membership",
+      "membershipPlaceholder": "Select a membership tier",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Enter your full name",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter your phone number",
+      "message": "Message (Optional)",
+      "messagePlaceholder": "Any special requests or notes",
+      "submit": "Submit Registration",
+      "submitting": "Submitting...",
+      "success": "Thank you! We will contact you shortly to confirm your booking.",
+      "required": "This field is required",
+      "invalidPhone": "Please enter a valid phone number"
+    },
+    "facilities": {
+      "gym": "Luxurya Gym",
+      "aqua": "Luxurya Aqua",
+      "salon": "Luxurya Salon"
+    }
+  },
+  "footer": {
+    "tagline": "Global Vitality Ecosystem",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "contact": "Contact",
+      "careers": "Careers"
+    },
+    "social": "Follow Us",
+    "copyright": "© {{year}} Luxurya. All rights reserved.",
+    "location": "Algiers, Algeria"
+  },
+  "floating": {
+    "bookNow": "Book Now",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "preloader": {
+    "loading": "Loading"
+  }
+}
